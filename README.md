@@ -18,7 +18,7 @@
 
 <p align="center">
   同一份 GitHub 年度贡献格（<b>一列 = 一周，一行 = 一天</b>）交给一整组街机玩法重新演绎，全部集中在这里：<br>
-  8 个街机玩法（贪吃蛇 + 7 张街机卡片，含 Space Invaders）。<br>
+  8 个街机玩法（贪吃蛇 + 7 张街机卡片）。<br>
   每张 SVG 卡片都有浅色 / 深色两套，随系统主题自动切换。
 </p>
 
@@ -52,13 +52,13 @@
   </picture>
 </p>
 
-**Space Invaders** — 战机发射激光清理贡献格
+**Galaga** — 战机发射激光清理贡献格
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/space-invaders-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/space-invaders.svg">
-    <img alt="Space Invaders contribution card" src="assets/space-invaders.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/galaga-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/galaga.svg">
+    <img alt="Galaga contribution card" src="assets/galaga.svg">
   </picture>
 </p>
 
@@ -102,6 +102,6 @@
   </picture>
 </p>
 
-> 🛠 贪吃蛇与 7 张街机卡片由 [contrib-core](https://github.com/h1s97x/contrib-core) 的渲染器生成，每个玩法另有一个只转发参数的薄壳仓 `contrib-arcade-<game>`（贪吃蛇对应 [contrib-arcade-snake](https://github.com/h1s97x/contrib-arcade-snake)；Space Invaders 对应 [contrib-space-invaders](https://github.com/h1s97x/contrib-space-invaders)，由 `contrib-arcade-galaga` 改名而来）
+> 🛠 贪吃蛇与 7 张街机卡片由 [contrib-core](https://github.com/h1s97x/contrib-core) 的渲染器生成，每个玩法另有一个只转发参数的薄壳仓 `contrib-arcade-<game>`（贪吃蛇对应 [contrib-arcade-snake](https://github.com/h1s97x/contrib-arcade-snake)）
 >
-> 贪吃蛇（6 点 UTC）每天由 GitHub Actions 定时刷新；7 张街机卡片（含 Space Invaders）目前按 contrib-core 版本手动重新生成
+> 贪吃蛇（6 点 UTC）每天由 GitHub Actions 定时刷新；7 张街机卡片目前按 contrib-core 版本手动重新生成
