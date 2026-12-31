@@ -8,6 +8,10 @@
 
 [<img align="left" width="390" alt="🦑" src="https://gist.githubusercontent.com/h1s97x/1b64184fcfdbc564141eb8fe11433154/raw/medias.svg">](#)
 [<img align="right" width="390" alt="🦑" src="https://gist.githubusercontent.com/h1s97x/1b64184fcfdbc564141eb8fe11433154/raw/achievements.svg">](#)
+
+<!-- 行间占位图把街机分组整体推到第二行两张卡的浮动范围之下，避免标题和说明被挤进两卡之间的窄缝 -->
+[<img width="100%" height="1" alt="🦑" src="https://gist.githubusercontent.com/lowlighter/3c6eaedf50273adfb7a510822672f570/raw/placeholder.svg">](#)
+
 ---
 
 <h2 align="center">🕹 街机贡献卡片</h2>
