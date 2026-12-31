@@ -10,32 +10,28 @@
 [<img align="right" width="390" alt="🦑" src="https://gist.githubusercontent.com/h1s97x/1b64184fcfdbc564141eb8fe11433154/raw/achievements.svg">](#)
 ---
 
+<h2 align="center">🕹 街机贡献卡片</h2>
+
+<p align="center">
+  同一份 GitHub 年度贡献格（<b>一列 = 一周，一行 = 一天</b>）交给一整组街机玩法重新演绎，全部集中在这里：<br>
+  太空射击（space-invaders）+ 8 个 <code>contrib-arcade</code> 玩法（贪吃蛇 + 7 张街机卡片）。<br>
+  每张 SVG 卡片都有浅色 / 深色两套，随系统主题自动切换。
+</p>
+
+**Space Invaders** — 把一年的活跃日历变成太空射击动画：有活跃的日期就是一个敌人（亮度越高越难打），飞船从底部逐个清场
+
+<p align="center">
+  <img src="game.gif" alt="h1s97x's GitHub space shooter game">
+</p>
+
+**Snake** — 贪吃蛇从尾部一路吃过去，走过的格子逐个亮起，最后吐出这张会动的 SVG
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="snake.svg">
     <img alt="github contribution snake" src="snake.svg">
   </picture>
-</p>
-
-<details>
-  <summary>🚀 点击开启我的 GitHub 太空射击小游戏</summary>
-  <br>
-  <p align="center">
-    <img src="game.gif" alt="h1s97x's GitHub space shooter game">
-  </p>
-  <p align="center">
-    <sub>你的 GitHub 贡献图就是外星人基地 — 打得越多，敌人越强！</sub>
-  </p>
-</details>
-
----
-
-<h2 align="center">🕹 街机贡献卡片</h2>
-
-<p align="center">
-  同一份 GitHub 年度贡献格，交给 7 个街机玩法重新演绎（加上上面的贪吃蛇，就是完整的 <code>contrib-arcade</code> 系列）。<br>
-  每张卡片都有浅色 / 深色两套 SVG，随系统主题自动切换。
 </p>
 
 **Pac-Man** — 吃豆人吃掉贡献格，幽灵在后面追赶
@@ -107,3 +103,9 @@
     <img alt="Tetris contribution card" src="assets/tetris.svg">
   </picture>
 </p>
+
+> 🛠 太空射击由 [space-invaders](https://github.com/h1s97x/space-invaders) 生成（`game.gif`）
+>
+> 🛠 贪吃蛇与 7 张街机卡片由 [contrib-core](https://github.com/h1s97x/contrib-core) 的渲染器生成，每个玩法另有一个只转发参数的薄壳仓 `contrib-arcade-<game>`（贪吃蛇对应 [contrib-arcade-snake](https://github.com/h1s97x/contrib-arcade-snake)）
+>
+> 太空射击（3 点 UTC）与贪吃蛇（6 点 UTC）每天由 GitHub Actions 定时刷新；7 张街机卡片目前按 contrib-core 版本手动重新生成
