@@ -9,8 +9,60 @@
 [<img align="left" width="390" alt="🦑" src="https://gist.githubusercontent.com/h1s97x/1b64184fcfdbc564141eb8fe11433154/raw/medias.svg">](#)
 [<img align="right" width="390" alt="🦑" src="https://gist.githubusercontent.com/h1s97x/1b64184fcfdbc564141eb8fe11433154/raw/achievements.svg">](#)
 
-<!-- 行间占位图把街机分组整体推到第二行两张卡的浮动范围之下，避免标题和说明被挤进两卡之间的窄缝 -->
+<!-- 行间占位图把后面的分组整体推到上面两张卡的浮动范围之下，避免标题和说明被挤进两卡之间的窄缝 -->
 [<img width="100%" height="1" alt="🦑" src="https://gist.githubusercontent.com/lowlighter/3c6eaedf50273adfb7a510822672f570/raw/placeholder.svg">](#)
+
+---
+
+<h2 align="center">📈 GitHub 数据卡片</h2>
+
+<p align="center">
+  由 <a href="https://github.com/h1s97x/profile-metrics">profile-metrics</a> 基于 GitHub 贡献数据生成的 4 张卡片，<br>
+  每张都有浅色 / 深色两套，随系统主题自动切换。
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/general-dark.svg">
+  <img align="left" width="390" src="assets/general-light.svg" alt="概览：个人资料、贡献日历、语言栈">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
+  <img align="right" width="390" src="assets/contrib-light.svg" alt="贡献：年度贡献、成就、连续活跃、活跃习惯">
+</picture>
+
+[<img width="100%" height="1" alt="🦑" src="assets/placeholder.svg">](#)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/repos-dark.svg">
+  <img align="left" width="390" src="assets/repos-light.svg" alt="仓库：最近更新、置顶、收藏">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/community-dark.svg">
+  <img align="right" width="390" src="assets/community-light.svg" alt="社区：关注者、团队、活跃分、活动">
+</picture>
+
+<!-- 行间占位图把后面的 3D 分组推到上面两张卡的浮动范围之下 -->
+[<img width="100%" height="1" alt="🦑" src="assets/placeholder.svg">](#)
+
+---
+
+<h2 align="center">🧊 3D 贡献日历</h2>
+
+<p align="center">
+  把一整年的 GitHub 贡献数据堆成等距立体方块，柱子越高代表当天越活跃；<br>
+  浅色 / 深色随系统主题自动切换。
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-gitblock-dark.svg">
+    <img width="900" alt="3D GitHub contribution calendar" src="assets/profile-gitblock.svg">
+  </picture>
+</p>
+
+<p align="center">
+  由 <a href="https://github.com/h1s97x/profile-3d-contrib">profile-3d-contrib</a> 的 gitblock / gitblock-dark 主题生成，与上面的数据卡片、下面的街机卡片一样由 GitHub Actions 每日定时刷新。
+</p>
 
 ---
 
@@ -104,4 +156,4 @@
 
 > 🛠 贪吃蛇与 7 张街机卡片由 [contrib-core](https://github.com/h1s97x/contrib-core) 的渲染器生成，每个玩法另有一个只转发参数的薄壳仓 `contrib-arcade-<game>`（贪吃蛇对应 [contrib-arcade-snake](https://github.com/h1s97x/contrib-arcade-snake)）
 >
-> 贪吃蛇（6 点 UTC）每天由 GitHub Actions 定时刷新；7 张街机卡片目前按 contrib-core 版本手动重新生成
+> 贪吃蛇（6 点 UTC）与 7 张街机卡片（3 点 UTC）每天由 GitHub Actions 定时刷新（渲染 14 个浅 / 深 SVG 写回 `assets/`，内容有变化才提交），也可在 Actions 页面手动触发
