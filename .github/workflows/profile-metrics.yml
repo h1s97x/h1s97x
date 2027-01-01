@@ -1,0 +1,67 @@
+name: Profile Metrics
+
+# profile-metrics 四张卡片（general / contrib / repos / community）的浅/深版，
+# 数据源是 GitHub。Action 输入项命名对齐 lowlighter/metrics，多卡片配置走 config 兜底。
+# 产物先落在 profile-metrics/，再归集到 assets/ 后提交（embed.md 不入库）。
+
+on:
+  schedule:
+    - cron: "30 4 * * *" # 每天 4:30 UTC（避开 metrics 0 点 / arcade 3 点 / snake 6 点）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: generate profile-metrics cards
+        uses: h1s97x/profile-metrics@main
+        with:
+          # 读 contributionsCollection 需要 classic PAT；未配置时回落到内置令牌
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          user: h1s97x
+          platform: github
+          template: classic
+          output_action: none
+          output_dir: profile-metrics
+          themes: light,dark
+          raw_base: https://raw.githubusercontent.com/h1s97x/h1s97x/main/assets/
+          config: |
+            cards=general,contrib,repos,community
+            card_general_plugins=base,calendar,stacks
+            card_contrib_plugins=contributions,achievements,streaks,habits
+            card_repos_plugins=repositories,pinned,stars
+            card_community_plugins=people,groups,score,activity
+            card_repos_repositories_limit=5
+            card_repos_pinned_limit=1
+            card_repos_stars_limit=4
+            card_community_people_limit=3
+            card_community_activity_limit=3
+            calendar_limit=26
+            calendar_metric=score
+            stacks_limit=6
+
+      - name: move cards into assets and commit
+        run: |
+          set -e
+          mkdir -p assets
+          mv profile-metrics/*.svg assets/
+          rm -rf profile-metrics
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add \
+            assets/general-light.svg assets/general-dark.svg \
+            assets/contrib-light.svg assets/contrib-dark.svg \
+            assets/repos-light.svg assets/repos-dark.svg \
+            assets/community-light.svg assets/community-dark.svg \
+            assets/placeholder.svg
+          if git diff --cached --quiet; then
+            echo "profile-metrics 卡片无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: refresh profile metrics cards"
+          git push
