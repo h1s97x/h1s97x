@@ -17,6 +17,8 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
+    # METRICS_TOKEN 配在 production 环境（与 metrics.yml 一致），job 必须声明 environment 才能读到
+    environment: production
     strategy:
       fail-fast: false
       matrix:
