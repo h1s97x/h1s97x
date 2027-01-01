@@ -1,0 +1,82 @@
+name: Arcade Cards
+
+# 7 张街机贡献卡片（浅色 + 深色，共 14 个 SVG）的每日自动刷新。
+# 数据源是 GitHub 贡献日历，渲染器来自 contrib-core（与 contrib-arcade-<game>
+# 薄壳仓 action.yml 里 pin 的 h1s97x/contrib-core@v3.6.0 同版本，渲染结果一致）。
+# GitHub Actions 的 `uses:` 不支持表达式，所以矩阵里直接调 contrib-core 并用
+# renderer 输入切换玩法，而不是按游戏名拼 contrib-arcade-<game> 仓地址。
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # 每天 3:00 UTC（避开 metrics 0 点 / snake 6 点）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        renderer:
+          - pacman
+          - breakout
+          - galaga
+          - puzzle-bobble
+          - bomberman
+          - minesweeper
+          - tetris
+    steps:
+      - name: render ${{ matrix.renderer }}
+        uses: h1s97x/contrib-core@v3.6.0
+        with:
+          platform: github
+          renderer: ${{ matrix.renderer }}
+          user_name: h1s97x
+          # 读私有贡献需要带 repo 权限的 classic PAT；未配置时回落到内置令牌（只有公开贡献）
+          github_token: ${{ secrets.METRICS_TOKEN || github.token }}
+          days: "365"
+          outputs: |
+            assets/${{ matrix.renderer }}.svg
+            assets/${{ matrix.renderer }}-dark.svg?palette=github-dark
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arcade-${{ matrix.renderer }}
+          path: assets/${{ matrix.renderer }}*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  commit:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: arcade-*
+          path: assets
+          merge-multiple: true
+
+      - name: commit and push
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add \
+            assets/pacman.svg assets/pacman-dark.svg \
+            assets/breakout.svg assets/breakout-dark.svg \
+            assets/galaga.svg assets/galaga-dark.svg \
+            assets/puzzle-bobble.svg assets/puzzle-bobble-dark.svg \
+            assets/bomberman.svg assets/bomberman-dark.svg \
+            assets/minesweeper.svg assets/minesweeper-dark.svg \
+            assets/tetris.svg assets/tetris-dark.svg
+          if git diff --cached --quiet; then
+            echo "街机卡片无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: refresh arcade contribution cards"
+          git push
