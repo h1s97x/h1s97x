@@ -1,0 +1,55 @@
+name: Profile 3D Contrib
+
+# 3D 贡献日历（浅色 gitblock + 深色 gitblock-dark 两份），数据源是 GitHub。
+# 与 CNB 主页同一套渲染器（h1s97x/profile-3d-contrib 的 GitHub 容器 action 形态），
+# 产物先落在 profile-3d-contrib/，再归集到 assets/ 后提交。
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # 每天 18:00 UTC（上游推荐时段，与其他定时任务不冲突）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: generate 3d calendar (gitblock)
+        uses: h1s97x/profile-3d-contrib@main
+        env:
+          # 读私有贡献需要带 repo 权限的 classic PAT；未配置时回落到内置令牌（只有公开贡献）
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          USERNAME: h1s97x
+          PLATFORM: github
+          PLUGIN_THEME: gitblock
+          PLUGIN_OUTPUT: profile-gitblock.svg
+
+      - name: generate 3d calendar (gitblock-dark)
+        uses: h1s97x/profile-3d-contrib@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          USERNAME: h1s97x
+          PLATFORM: github
+          PLUGIN_THEME: gitblock-dark
+          PLUGIN_OUTPUT: profile-gitblock-dark.svg
+
+      - name: move svgs into assets and commit
+        run: |
+          set -e
+          mkdir -p assets
+          mv profile-3d-contrib/profile-gitblock.svg assets/profile-gitblock.svg
+          mv profile-3d-contrib/profile-gitblock-dark.svg assets/profile-gitblock-dark.svg
+          rm -rf profile-3d-contrib
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/profile-gitblock.svg assets/profile-gitblock-dark.svg
+          if git diff --cached --quiet; then
+            echo "3D 贡献日历无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: update 3d contribution calendar"
+          git push
