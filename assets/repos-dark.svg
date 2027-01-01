@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="658" viewBox="0 0 390 658" role="img" aria-label="profile-metrics for " class="profile-metrics theme-dark preset-github">
+  <style><![CDATA[/* profile-metrics — classic 模板样式（纯 SVG，不内嵌 HTML，所有文字按文本宽度手工排布）。
+   颜色值由渲染器按主题预设（github / tokyonight / gruvbox / radical / transparent）
+   与深浅模式替换花括号占位符，因此这里只写语义色，不写死具体色值。
+   partial 里的命名色 class（cm-fg / cm-accent / cal-l2 …）与这里的规则一一对应。 */
+
+text {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+}
+
+/* 填充色（文字与图形共用） */
+.cm-fg { fill: #e6edf3; }
+.cm-muted { fill: #8b949e; }
+.cm-accent { fill: #58a6ff; }
+.cm-accent-fg { fill: #ffffff; }
+.cm-card { fill: #161b22; }
+.cm-track { fill: #21262d; }
+.cm-border { fill: #30363d; }
+.cm-white { fill: #ffffff; }
+.cm-good { fill: #3fb950; }
+.cm-icon { fill: #959da5; }
+
+/* 描边色 */
+.cm-s-fg { stroke: #e6edf3; }
+.cm-s-muted { stroke: #8b949e; }
+.cm-s-accent { stroke: #58a6ff; }
+.cm-s-border { stroke: #30363d; }
+.cm-s-good { stroke: #3fb950; }
+
+/* 图标继承色（嵌套 svg 用 currentColor 描边） */
+.cm-c-fg { color: #e6edf3; }
+.cm-c-muted { color: #8b949e; }
+.cm-c-accent { color: #58a6ff; }
+.cm-c-accent-fg { color: #ffffff; }
+.cm-c-white { color: #ffffff; }
+.cm-c-icon { color: #959da5; }
+.cm-c-good { color: #3fb950; }
+
+/* 贡献日历色阶：0 空格 → 4 最深 */
+.cal-l0 { fill: #161b22; }
+.cal-l1 { fill: #0e4429; }
+.cal-l2 { fill: #006d32; }
+.cal-l3 { fill: #26a641; }
+.cal-l4 { fill: #39d353; }
+.cal-today { stroke: #58a6ff; stroke-width: 1; }
+
+/* 未解锁的成就整格半透明 */
+.achv-locked { opacity: 0.45; }
+
+/* 数字等宽对齐（分数、百分比、时间戳） */
+.cm-num { font-variant-numeric: tabular-nums; }
+
+/* 统一斜体小字页脚 */
+.cm-italic { font-style: italic; }
+]]></style>
+  <defs>
+    <clipPath id="cm-card"><rect x="0" y="0" width="390" height="658" rx="10" /></clipPath>
+  </defs>
+  <g clip-path="url(#cm-card)">
+    <rect x="0" y="0" width="390" height="658" fill="#0d1117" />
+    <g transform="translate(16, 16)">
+      
+        
+          <g class="plugin-section" transform="translate(0, 0)">
+<g class="plugin-repositories" data-height="260">
+  <svg x="8" y="12" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="m8.878.392 5.25 3.045c.54.314.872.89.872 1.514v6.098a1.75 1.75 0 0 1-.872 1.514l-5.25 3.045a1.75 1.75 0 0 1-1.756 0l-5.25-3.045A1.75 1.75 0 0 1 1 11.049V4.951c0-.624.332-1.201.872-1.514L7.122.392a1.75 1.75 0 0 1 1.756 0ZM7.875 1.69l-4.63 2.685L8 7.133l4.755-2.758-4.63-2.685a.248.248 0 0 0-.25 0ZM2.5 5.677v5.372c0 .09.047.171.125.216l4.625 2.683V8.432Zm6.25 8.271 4.625-2.683a.25.25 0 0 0 .125-.216V5.677L8.75 8.432Z"/></svg><text class="cm-accent" x="32" y="25.76" font-size="16" font-weight="400">Repositories</text><text class="cm-muted" x="350" y="25.76" font-size="12" text-anchor="end">repositories</text><text class="cm-accent cm-num" x="274" y="25.76" font-size="12" font-weight="600" text-anchor="end">91</text>
+  
+    
+      <text class="cm-accent" x="8" y="47" font-size="14" font-weight="600">awesome-lean4-cn</text>
+      <g class="repo-meta"><svg x="266.88" y="52" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7-3.25v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5a.75.75 0 0 1 1.5 0Z"/></svg><text class="cm-muted" x="286.88" y="64.32" font-size="12">1 Jan 2027</text></g>
+    
+      <text class="cm-accent" x="8" y="91" font-size="14" font-weight="600">PathFinder</text>
+      <g class="repo-meta"><svg x="8" y="96" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></svg><text class="cm-muted" x="28" y="108.32" font-size="12">1</text><text class="cm-muted" x="46.96" y="108.32" font-size="12">TypeScript</text></g>
+    
+      <text class="cm-accent" x="8" y="135" font-size="14" font-weight="600">blender-labs</text>
+      <g class="repo-meta"><text class="cm-muted" x="8" y="152.32" font-size="12">Python</text></g>
+    
+      <text class="cm-accent" x="8" y="179" font-size="14" font-weight="600">profile-metrics</text>
+      <g class="repo-meta"><text class="cm-muted" x="8" y="196.32" font-size="12">TypeScript</text></g>
+    
+      <text class="cm-accent" x="8" y="223" font-size="14" font-weight="600">h1s97x</text>
+      <g class="repo-meta"><svg x="8" y="228" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></svg><text class="cm-muted" x="28" y="240.32" font-size="12">1</text></g>
+    
+  
+</g>
+</g>
+        
+      
+        
+          <g class="plugin-section" transform="translate(0, 272)">
+<g class="plugin-pinned" data-height="102">
+  <svg x="8" y="12" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M3 2.75C3 1.784 3.784 1 4.75 1h6.5c.966 0 1.75.784 1.75 1.75v11.5a.75.75 0 0 1-1.227.579L8 11.722l-3.773 3.107A.751.751 0 0 1 3 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.91l3.023-2.489a.75.75 0 0 1 .954 0l3.023 2.49V2.75a.25.25 0 0 0-.25-.25Z"/></svg><text class="cm-accent" x="32" y="25.76" font-size="16" font-weight="400">Pinned</text><text class="cm-muted" x="350" y="25.76" font-size="12" text-anchor="end">repositories</text><text class="cm-accent cm-num" x="274" y="25.76" font-size="12" font-weight="600" text-anchor="end">2</text>
+  
+    
+      <text class="cm-accent" x="8" y="47" font-size="14" font-weight="600">h1s97x.github.io</text>
+      
+      <g class="pinned-meta"><svg x="8" y="70" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></svg><text class="cm-muted" x="28" y="82.32" font-size="12">1</text><text class="cm-muted" x="46.96" y="82.32" font-size="12">TypeScript</text><text class="cm-muted" x="124.24" y="82.32" font-size="12">MIT</text></g>
+    
+  
+</g>
+</g>
+        
+      
+        
+          <g class="plugin-section" transform="translate(0, 386)">
+<g class="plugin-stars" data-height="216">
+  <svg x="8" y="12" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></svg><text class="cm-accent" x="32" y="25.76" font-size="16" font-weight="400">Stars</text><text class="cm-muted" x="350" y="25.76" font-size="12" text-anchor="end">starred</text><text class="cm-accent cm-num" x="300.64" y="25.76" font-size="12" font-weight="600" text-anchor="end">100</text>
+  
+    
+      <text class="cm-accent" x="8" y="47" font-size="14" font-weight="600">TencentLBS/tencentmap-map-assistant</text>
+      <g class="stars-meta"><svg x="8" y="52" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></svg><text class="cm-muted" x="28" y="64.32" font-size="12">3</text><text class="cm-muted" x="46.96" y="64.32" font-size="12">HTML</text></g>
+    
+      <text class="cm-accent" x="8" y="91" font-size="14" font-weight="600">yxw007/vscode-translate-next</text>
+      <g class="stars-meta"><svg x="8" y="96" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></svg><text class="cm-muted" x="28" y="108.32" font-size="12">77</text><text class="cm-muted" x="53.92" y="108.32" font-size="12">CSS</text></g>
+    
+      <text class="cm-accent" x="8" y="135" font-size="14" font-weight="600">TencentCloud/TencentDB-Agent-Memory</text>
+      <g class="stars-meta"><svg x="8" y="140" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></svg><text class="cm-muted" x="28" y="152.32" font-size="12">31.7k</text><text class="cm-muted" x="70.96" y="152.32" font-size="12">TypeScript</text></g>
+    
+      <text class="cm-accent" x="8" y="179" font-size="14" font-weight="600">stablyai/orca</text>
+      <g class="stars-meta"><svg x="8" y="184" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></svg><text class="cm-muted" x="28" y="196.32" font-size="12">229k</text><text class="cm-muted" x="67.36" y="196.32" font-size="12">TypeScript</text></g>
+    
+  
+</g>
+</g>
+        
+      
+      
+        
+        <g class="plugin-footer" transform="translate(0, 602)">
+          
+            <text class="cm-muted cm-italic" x="358" y="9.6" font-size="10" text-anchor="end">Last updated 1 Jan 2027 13:42 UTC</text>
+          
+            <text class="cm-muted cm-italic" x="358" y="21.6" font-size="10" text-anchor="end">profile-metrics for GitHub</text>
+          
+        </g>
+      
+    </g>
+  </g>
+</svg>
