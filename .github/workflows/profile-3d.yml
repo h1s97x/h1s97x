@@ -53,9 +53,10 @@ jobs:
         run: |
           set -e
           mkdir -p assets
-          mv profile-3d-contrib/profile-gitblock.svg assets/profile-gitblock.svg
-          mv profile-3d-contrib/profile-gitblock-dark.svg assets/profile-gitblock-dark.svg
-          rm -rf profile-3d-contrib
+          # 容器 action 以 root 身份创建 profile-3d-contrib/，普通用户无法直接 mv/rm，改为 cp + sudo rm
+          cp profile-3d-contrib/profile-gitblock.svg assets/profile-gitblock.svg
+          cp profile-3d-contrib/profile-gitblock-dark.svg assets/profile-gitblock-dark.svg
+          sudo rm -rf profile-3d-contrib
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add assets/profile-gitblock.svg assets/profile-gitblock-dark.svg
@@ -64,4 +65,13 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update 3d contribution calendar"
-          git push
+          # 定时任务可能与其他卡片流水线同时提交，push 被拒时 rebase 到远端最新再重试
+          pushed=0
+          for attempt in 1 2 3; do
+            if git push; then pushed=1; break; fi
+            git pull --rebase origin main
+          done
+          if [ "$pushed" != 1 ]; then
+            echo "::error::多次推送 main 仍被拒绝，放弃本次提交" >&2
+            exit 1
+          fi

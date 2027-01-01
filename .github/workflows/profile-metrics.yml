@@ -90,4 +90,13 @@ jobs:
             exit 0
           fi
           git commit -m "chore: refresh profile metrics cards"
-          git push
+          # 定时任务可能与其他卡片流水线同时提交，push 被拒时 rebase 到远端最新再重试
+          pushed=0
+          for attempt in 1 2 3; do
+            if git push; then pushed=1; break; fi
+            git pull --rebase origin main
+          done
+          if [ "$pushed" != 1 ]; then
+            echo "::error::多次推送 main 仍被拒绝，放弃本次提交" >&2
+            exit 1
+          fi
