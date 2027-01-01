@@ -18,11 +18,21 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      # 必须用 classic PAT：GITHUB_TOKEN 读不到私有贡献，缺少 secret 时直接失败，
+      # 避免用残缺数据覆盖 assets/。
+      - name: require METRICS_TOKEN
+        env:
+          TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error::缺少 METRICS_TOKEN secret（classic PAT，需 repo + read:user 权限）" >&2
+            exit 1
+          fi
+
       - name: generate 3d calendar (gitblock)
         uses: h1s97x/profile-3d-contrib@main
         env:
-          # 读私有贡献需要带 repo 权限的 classic PAT；未配置时回落到内置令牌（只有公开贡献）
-          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
           USERNAME: h1s97x
           PLATFORM: github
           PLUGIN_THEME: gitblock
@@ -31,7 +41,7 @@ jobs:
       - name: generate 3d calendar (gitblock-dark)
         uses: h1s97x/profile-3d-contrib@main
         env:
-          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
           USERNAME: h1s97x
           PLATFORM: github
           PLUGIN_THEME: gitblock-dark
