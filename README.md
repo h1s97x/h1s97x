@@ -14,6 +14,16 @@
 
 ---
 
+<!--
+  ⏸ 以下两节「GitHub 数据卡片」「3D 贡献日历」暂时隐藏。
+  原因：它们引用的 assets/general-*.svg、contrib-*.svg、repos-*.svg、community-*.svg、
+  profile-gitblock(-dark).svg 还没生成过（对应 workflow 已配好，但需要先配好
+  METRICS_TOKEN secret 并成功跑一次才会出图），直接展示会是破图。
+  等首次运行成功、上述 SVG 提交进 assets/ 后，把这两节从注释里放出来即可。
+-->
+
+<!--
+---
 <h2 align="center">📈 GitHub 数据卡片</h2>
 
 <p align="center">
@@ -41,11 +51,9 @@
   <img align="right" width="390" src="assets/community-light.svg" alt="社区：关注者、团队、活跃分、活动">
 </picture>
 
-<!-- 行间占位图把后面的 3D 分组推到上面两张卡的浮动范围之下 -->
 [<img width="100%" height="1" alt="🦑" src="assets/placeholder.svg">](#)
 
 ---
-
 <h2 align="center">🧊 3D 贡献日历</h2>
 
 <p align="center">
@@ -65,7 +73,9 @@
 </p>
 
 ---
+-->
 
+---
 <h2 align="center">🕹 街机贡献卡片</h2>
 
 <p align="center">
