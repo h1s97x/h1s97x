@@ -44,32 +44,3 @@ jobs:
           plugin_anilist_sections: favorites, characters
           plugin_anilist_limit: 4
           plugin_anilist_limit_characters: 22
-          
-      - name: 🦑 Achievements
-        if: ${{ success() || failure() }}
-        uses: lowlighter/metrics@latest
-        with:
-          filename: achievements.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: header
-          output_action: gist
-          committer_gist: ${{ secrets.GIST }}
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_limit: 5
-
-      - name: 🦑 Steam
-        if: ${{ success() || failure() }}
-        uses: lowlighter/metrics@latest
-        with:
-          filename: steam.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          output_action: gist
-          committer_gist: ${{ secrets.GIST }}
-          plugin_steam: yes
-          plugin_steam_user: ${{ secrets.STEAM_ID }}
-          plugin_steam_token: ${{ secrets.STEAM_TOKEN }}
-          plugin_steam_sections: player, most-played, recently-played
-          plugin_steam_games_limit: 8
-          plugin_steam_achievements_limit: 2
