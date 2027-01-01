@@ -89,7 +89,7 @@ text {
         <text class="cm-fg cm-num" x="110.6" y="144" font-size="16" font-weight="600" text-anchor="middle">55</text>
         <text class="cm-muted" x="110.6" y="162" font-size="12" text-anchor="middle">following</text>
       
-        <text class="cm-fg cm-num" x="179" y="144" font-size="16" font-weight="600" text-anchor="middle">90</text>
+        <text class="cm-fg cm-num" x="179" y="144" font-size="16" font-weight="600" text-anchor="middle">91</text>
         <text class="cm-muted" x="179" y="162" font-size="12" text-anchor="middle">repositories</text>
       
         <text class="cm-fg cm-num" x="247.4" y="144" font-size="16" font-weight="600" text-anchor="middle">487</text>
@@ -107,7 +107,7 @@ text {
         
           <g class="plugin-section" transform="translate(0, 186)">
 <g class="plugin-calendar" data-height="151">
-  <svg x="8" y="12" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/></svg><text class="cm-accent" x="32" y="25.76" font-size="16" font-weight="400">Contributions</text><text class="cm-muted" x="350" y="25.76" font-size="12" text-anchor="end">contributions</text><text class="cm-accent cm-num" x="267.52" y="25.76" font-size="12" font-weight="600" text-anchor="end">7.10k</text>
+  <svg x="8" y="12" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/></svg><text class="cm-accent" x="32" y="25.76" font-size="16" font-weight="400">Contributions</text><text class="cm-muted" x="350" y="25.76" font-size="12" text-anchor="end">contributions</text><text class="cm-accent cm-num" x="267.52" y="25.76" font-size="12" font-weight="600" text-anchor="end">7.12k</text>
   <g class="calendar-months">
     
       <text class="cm-muted" x="32" y="42.96" font-size="11">Jul</text>
@@ -572,54 +572,54 @@ text {
         
           <g class="plugin-section" transform="translate(0, 349)">
 <g class="plugin-stacks" data-height="240">
-  <svg x="8" y="12" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M7.122.392a1.75 1.75 0 0 1 1.756 0l5.003 2.902c.83.481.83 1.68 0 2.162L8.878 8.358a1.75 1.75 0 0 1-1.756 0L2.119 5.456a1.251 1.251 0 0 1 0-2.162ZM8.125 1.69a.248.248 0 0 0-.25 0l-4.63 2.685 4.63 2.685a.248.248 0 0 0 .25 0l4.63-2.685ZM1.601 7.789a.75.75 0 0 1 1.025-.273l5.249 3.044a.248.248 0 0 0 .25 0l5.249-3.044a.75.75 0 0 1 .752 1.298l-5.248 3.044a1.75 1.75 0 0 1-1.756 0L1.874 8.814A.75.75 0 0 1 1.6 7.789Zm0 3.5a.75.75 0 0 1 1.025-.273l5.249 3.044a.248.248 0 0 0 .25 0l5.249-3.044a.75.75 0 0 1 .752 1.298l-5.248 3.044a1.75 1.75 0 0 1-1.756 0l-5.248-3.044a.75.75 0 0 1-.273-1.025Z"/></svg><text class="cm-accent" x="32" y="25.76" font-size="16" font-weight="400">Stacks</text><text class="cm-muted" x="350" y="25.76" font-size="12" text-anchor="end">repositories</text><text class="cm-accent cm-num" x="274" y="25.76" font-size="12" font-weight="600" text-anchor="end">91</text>
+  <svg x="8" y="12" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" class="cm-c-icon"><path d="M7.122.392a1.75 1.75 0 0 1 1.756 0l5.003 2.902c.83.481.83 1.68 0 2.162L8.878 8.358a1.75 1.75 0 0 1-1.756 0L2.119 5.456a1.251 1.251 0 0 1 0-2.162ZM8.125 1.69a.248.248 0 0 0-.25 0l-4.63 2.685 4.63 2.685a.248.248 0 0 0 .25 0l4.63-2.685ZM1.601 7.789a.75.75 0 0 1 1.025-.273l5.249 3.044a.248.248 0 0 0 .25 0l5.249-3.044a.75.75 0 0 1 .752 1.298l-5.248 3.044a1.75 1.75 0 0 1-1.756 0L1.874 8.814A.75.75 0 0 1 1.6 7.789Zm0 3.5a.75.75 0 0 1 1.025-.273l5.249 3.044a.248.248 0 0 0 .25 0l5.249-3.044a.75.75 0 0 1 .752 1.298l-5.248 3.044a1.75 1.75 0 0 1-1.756 0l-5.248-3.044a.75.75 0 0 1-.273-1.025Z"/></svg><text class="cm-accent" x="32" y="25.76" font-size="16" font-weight="400">Stacks</text><text class="cm-muted" x="350" y="25.76" font-size="12" text-anchor="end">repositories</text><text class="cm-accent cm-num" x="274" y="25.76" font-size="12" font-weight="600" text-anchor="end">92</text>
   
     <defs><clipPath id="cm-stacks-bar-342"><rect x="8" y="32" width="342" height="8" rx="5" /></clipPath></defs>
     <g class="stacks-bar" clip-path="url(#cm-stacks-bar-342)">
       
-        <rect x="8" y="32" width="127.15" height="8" fill="#A97BFF"/>
+        <rect x="8" y="32" width="125.54" height="8" fill="#A97BFF"/>
       
-        <rect x="135.15" y="32" width="92.08" height="8" fill="#3178c6"/>
+        <rect x="133.54" y="32" width="90.91" height="8" fill="#3178c6"/>
       
-        <rect x="227.23" y="32" width="26.31" height="8" fill="#00ADD8"/>
+        <rect x="224.46" y="32" width="25.97" height="8" fill="#00ADD8"/>
       
-        <rect x="253.54" y="32" width="17.54" height="8" fill="#89e051"/>
+        <rect x="250.43" y="32" width="17.32" height="8" fill="#89e051"/>
       
-        <rect x="271.08" y="32" width="13.15" height="8" fill="#3572A5"/>
+        <rect x="267.75" y="32" width="12.99" height="8" fill="#3572A5"/>
       
-        <rect x="284.23" y="32" width="13.15" height="8" fill="#3D6117"/>
+        <rect x="280.73" y="32" width="12.99" height="8" fill="#3D6117"/>
       
-        <rect x="297.38" y="32" width="52.62" height="8" fill="#8b949e"/>
+        <rect x="293.72" y="32" width="56.28" height="8" fill="#8b949e"/>
       
     </g>
     
       <circle cx="12" cy="62" r="4" fill="#A97BFF"/>
       <text class="cm-fg" x="22" y="67.04" font-size="14">Kotlin</text>
-      <text class="cm-muted cm-num" x="350" y="66.32" font-size="12" text-anchor="end">37.18%</text>
+      <text class="cm-muted cm-num" x="350" y="66.32" font-size="12" text-anchor="end">36.71%</text>
     
       <circle cx="12" cy="88" r="4" fill="#3178c6"/>
       <text class="cm-fg" x="22" y="93.04" font-size="14">TypeScript</text>
-      <text class="cm-muted cm-num" x="350" y="92.32" font-size="12" text-anchor="end">26.92%</text>
+      <text class="cm-muted cm-num" x="350" y="92.32" font-size="12" text-anchor="end">26.58%</text>
     
       <circle cx="12" cy="114" r="4" fill="#00ADD8"/>
       <text class="cm-fg" x="22" y="119.04" font-size="14">Go</text>
-      <text class="cm-muted cm-num" x="350" y="118.32" font-size="12" text-anchor="end">7.69%</text>
+      <text class="cm-muted cm-num" x="350" y="118.32" font-size="12" text-anchor="end">7.59%</text>
     
       <circle cx="12" cy="140" r="4" fill="#89e051"/>
       <text class="cm-fg" x="22" y="145.04" font-size="14">Shell</text>
-      <text class="cm-muted cm-num" x="350" y="144.32" font-size="12" text-anchor="end">5.13%</text>
+      <text class="cm-muted cm-num" x="350" y="144.32" font-size="12" text-anchor="end">5.06%</text>
     
       <circle cx="12" cy="166" r="4" fill="#3572A5"/>
       <text class="cm-fg" x="22" y="171.04" font-size="14">Python</text>
-      <text class="cm-muted cm-num" x="350" y="170.32" font-size="12" text-anchor="end">3.85%</text>
+      <text class="cm-muted cm-num" x="350" y="170.32" font-size="12" text-anchor="end">3.8%</text>
     
       <circle cx="12" cy="192" r="4" fill="#3D6117"/>
       <text class="cm-fg" x="22" y="197.04" font-size="14">TeX</text>
-      <text class="cm-muted cm-num" x="350" y="196.32" font-size="12" text-anchor="end">3.85%</text>
+      <text class="cm-muted cm-num" x="350" y="196.32" font-size="12" text-anchor="end">3.8%</text>
     
       <circle cx="12" cy="218" r="4" fill="#8b949e"/>
       <text class="cm-fg" x="22" y="223.04" font-size="14">Other</text>
-      <text class="cm-muted cm-num" x="350" y="222.32" font-size="12" text-anchor="end">15.38%</text>
+      <text class="cm-muted cm-num" x="350" y="222.32" font-size="12" text-anchor="end">16.46%</text>
     
   
 </g>
@@ -630,7 +630,7 @@ text {
         
         <g class="plugin-footer" transform="translate(0, 589)">
           
-            <text class="cm-muted cm-italic" x="358" y="9.6" font-size="10" text-anchor="end">Last updated 1 Jan 2027 13:42 UTC</text>
+            <text class="cm-muted cm-italic" x="358" y="9.6" font-size="10" text-anchor="end">Last updated 1 Jan 2027 14:18 UTC</text>
           
             <text class="cm-muted cm-italic" x="358" y="21.6" font-size="10" text-anchor="end">profile-metrics for GitHub</text>
           
