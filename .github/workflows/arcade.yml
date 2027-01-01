@@ -1,10 +1,13 @@
 name: Arcade Cards
 
 # 7 张街机贡献卡片（浅色 + 深色，共 14 个 SVG）的每日自动刷新。
-# 数据源是 GitHub 贡献日历，渲染器来自 contrib-core（与 contrib-arcade-<game>
-# 薄壳仓 action.yml 里 pin 的 h1s97x/contrib-core@v3.6.0 同版本，渲染结果一致）。
-# GitHub Actions 的 `uses:` 不支持表达式，所以矩阵里直接调 contrib-core 并用
-# renderer 输入切换玩法，而不是按游戏名拼 contrib-arcade-<game> 仓地址。
+# 数据源是 GitHub 贡献日历，渲染器来自 contrib-core。
+# 固定到 commit SHA 72aa2ae（2026-12-31），包含 12-30 重写的 SMIL 渲染器
+# （1166px 宽、纯 <animate>/<animateTransform>）：tag v3.6.0（736b885, 11-15）
+# 还是旧版 880px + CSS @keyframes 渲染，contrib-arcade-* 薄壳仓目前仍 pin 在
+# v3.6.0 上，跟着壳走会把主页街机图覆回旧样子，所以这里不用壳、也不跟浮动 main。
+# GitHub Actions 的 `uses:` 不支持表达式，矩阵直接调 contrib-core 并用
+# renderer 输入切换玩法。
 
 on:
   schedule:
@@ -43,7 +46,7 @@ jobs:
           fi
 
       - name: render ${{ matrix.renderer }}
-        uses: h1s97x/contrib-core@v3.6.0
+        uses: h1s97x/contrib-core@72aa2ae764472e19038853a1effe74b30b43374f
         with:
           platform: github
           renderer: ${{ matrix.renderer }}
