@@ -1,7 +1,9 @@
 name: Profile Metrics
 
 # profile-metrics 四张卡片（general / contrib / repos / community）的浅/深版，
-# 数据源是 GitHub。Action 输入项命名对齐 lowlighter/metrics，多卡片配置走 config 兜底。
+# 数据源是 GitHub。直接调用 h1s97x/profile-metrics 的 composite action（不用再检出后跑 run.sh）。
+# 该仓卡片视觉改版仍在进行（2027-01-01 当天连续提交），这里固定到确切 commit SHA
+# 144ddaa，保证产物可复现、不被上游半成品打断；改版稳定后可改回 @main 或正式 tag。
 # 产物先落在 profile-metrics/，再归集到 assets/ 后提交（embed.md 不入库）。
 
 on:
@@ -20,18 +22,6 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      # 暂不写 `uses: h1s97x/profile-metrics@main`：该仓 action.yml 的 committer_token
-      # 描述（不是 default）里写了未转义的 `${{ github.token }}`，GitHub 解析 action
-      # 元数据时会报 Unrecognized named-value: 'github' 导致整个 job 起不来。
-      # 这里检出该仓 main 后直接跑它的 action/run.sh（与 composite action 的唯一步骤等价），
-      # 不改动 profile-metrics 仓本身；等那边修好 action.yml 后可简化回 uses。
-      - name: checkout profile-metrics action
-        uses: actions/checkout@v6
-        with:
-          repository: h1s97x/profile-metrics
-          ref: main
-          path: .profile-metrics-action
-
       # 必须用 classic PAT：GITHUB_TOKEN 查 contributionsCollection 只能读公开数据/为空，
       # 缺少 secret 时直接失败，避免用残缺数据覆盖 assets/。
       - name: require METRICS_TOKEN
@@ -44,18 +34,17 @@ jobs:
           fi
 
       - name: generate profile-metrics cards
-        env:
-          PROFILE_METRICS_ACTION_PATH: ${{ github.workspace }}/.profile-metrics-action
-          PROFILE_METRICS_PLUGINS: base achievements activity calendar contributions groups habits people pinned repositories score stacks stars steam streaks
-          INPUT_TOKEN: ${{ secrets.METRICS_TOKEN }}
-          INPUT_USER: h1s97x
-          INPUT_PLATFORM: github
-          INPUT_TEMPLATE: classic
-          INPUT_OUTPUT_ACTION: none
-          INPUT_OUTPUT_DIR: profile-metrics
-          INPUT_THEMES: light,dark
-          INPUT_RAW_BASE: https://raw.githubusercontent.com/h1s97x/h1s97x/main/assets/
-          INPUT_CONFIG: |
+        uses: h1s97x/profile-metrics@144ddaa01704a6f0e0dfbf0060671ebfb48ceb3e
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: h1s97x
+          platform: github
+          template: classic
+          output_action: none
+          output_dir: profile-metrics
+          themes: light,dark
+          raw_base: https://raw.githubusercontent.com/h1s97x/h1s97x/main/assets/
+          config: |
             cards=general,contrib,repos,community
             card_general_plugins=base,calendar,stacks
             card_contrib_plugins=contributions,achievements,streaks,habits
@@ -69,7 +58,6 @@ jobs:
             calendar_limit=26
             calendar_metric=score
             stacks_limit=6
-        run: bash "$PROFILE_METRICS_ACTION_PATH/action/run.sh"
 
       - name: move cards into assets and commit
         run: |
